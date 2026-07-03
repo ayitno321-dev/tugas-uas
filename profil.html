@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil - Aplikasi Simpan Pinjam</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1abc9c, #16a085);
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 20px 30px;
+            color: white;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        main {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background-color: white;
+            max-width: 700px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        h2 {
+            color: #1abc9c;
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .divider {
+            width: 60px;
+            height: 4px;
+            background-color: #1abc9c;
+            border-radius: 2px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Aplikasi Simpan Pinjam
+</header>
+
+<main>
+    <div class="card">
+        <h2>Profil Aplikasi</h2>
+        <div class="divider"></div>
+
+        <p>
+            Aplikasi Simpan Pinjam merupakan aplikasi berbasis web yang
+            dirancang untuk membantu pengelolaan data simpanan dan pinjaman
+            anggota secara terstruktur dan terkomputerisasi. Aplikasi ini
+            memudahkan admin dalam mencatat transaksi simpanan, pinjaman,
+            serta angsuran dengan cepat dan akurat.
+        </p>
+
+        <p>
+            Dengan adanya aplikasi ini, proses pencatatan transaksi menjadi
+            lebih efisien, mengurangi kesalahan pencatatan manual, serta
+            mempermudah pembuatan laporan keuangan. Aplikasi ini sangat cocok
+            digunakan pada koperasi atau lembaga simpan pinjam skala kecil
+            hingga menengah.
+        </p>
+    </div>
+</main>
+
+</body>
+</html>
